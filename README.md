@@ -42,7 +42,7 @@ A mount can sit in several lists. The A.T.A.G. is Land, Underwater, Mechanical a
 - **Tiers**: Return, Effort, Setup and Scale rated **I–V** within *Management* (camp, staff, assets) or *Player Control* (what Kliff does by hand). Where nothing documents a payout, the method is marked not rated.
 
 | | |
-|---|---|
+| --- | --- |
 | **Leaves** | Greymanes · Trade · Bank · Pailune · Real Estate · Ships · Islands · Hustles |
 | **Category branches** | Potential (Fortune · Income · Groundwork) · Management · Player Control · When · Multipliers · Can Lose Money |
 | **Best for** | Away From the Controller · Money This Session · Scaling Up |
@@ -55,7 +55,7 @@ A mount can sit in several lists. The A.T.A.G. is Land, Underwater, Mechanical a
 - **One home per how-to**: plates about a mount or a money method (Royler, the Ocean Drifter, Gold Bars) take their steps and images from the Mounts or Riches plate, and every plate links the plates tied to it in other branches.
 
 | | |
-|---|---|
+| --- | --- |
 | **Leaves** | Travel · Underwater · Inventory · Gear · Camp · Money · Facilities · Ships & Pioneering · Settings |
 | **Category branches** | Priority (Essential · Worthwhile · Situational) · Built-in · Unlocks · When · Patched In |
 | **Shortlists** | Right Now · Everywhere · Early Game |
@@ -68,7 +68,7 @@ A mount can sit in several lists. The A.T.A.G. is Land, Underwater, Mechanical a
 - **Tiers**: Capacity, Payoff and Unlock rated **I–V**.
 
 | | |
-|---|---|
+| --- | --- |
 | **Leaves** | House Storage · Ship Storage · Mount Storage |
 | **Views** | The Sorter (Where it goes · What reads it) · Set-up Order · Tier ladder |
 
@@ -81,7 +81,7 @@ A mount can sit in several lists. The A.T.A.G. is Land, Underwater, Mechanical a
 - **Tiers**: Speed, Strength, Return and Effort rated **I–V**.
 
 | | |
-|---|---|
+| --- | --- |
 | **Leaves** | Building · Easter Eggs · Fleet Economy |
 | **Views** | Fastest Fleet · The Slipway (The bill · The stats) · Sail for (A fast ship · A strong fleet · Hauling) · Tier ladder |
 
